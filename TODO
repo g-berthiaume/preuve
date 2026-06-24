@@ -1,0 +1,12 @@
+# TODO
+
+- [ ] I could add a CLI
+    - [ ] Flag idea: `--version` Print the version
+    - [ ] Flag idea: `--randomize` Run tests in random order
+    - [ ] Flag idea: `--seed <number>` Set the random seed for test randomization
+    - [ ] Flag idea: `--filter-suite <suite>` Only executing test that fits the filter.
+    - [ ] Flag idea: `--tree` Print the file system tree with their tests
+
+- [ ] New verify API for floating point `VERIFY_NEAR(LEFT, RIGHT)`
+
+

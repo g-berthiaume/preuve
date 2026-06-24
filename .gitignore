@@ -1,0 +1,10 @@
+# Ignore binary
+*.obj
+*.exe
+
+# Windows specific
+*.pdb
+*.ilk
+
+# Ignore tools: RAD Debug Info (RDI)
+*.rdi

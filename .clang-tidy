@@ -1,0 +1,32 @@
+#
+# .clang-tidy for an arm-none-eabi-gcc project.
+# For more information about the options https://clang.llvm.org/extra/clang-tidy/index.html
+# g-berthiaume - 2022
+#
+
+---
+Checks: >
+  -*,
+  clang-analyzer-*,
+  cert-*,
+  bugprone-*,
+  performance-*,
+  portability-*,
+  readability-*,
+  concurrency-*,
+  misc-*,
+  -bugprone-easily-swappable-parameters,
+  -performance-enum-size,
+  -readability-magic-numbers,
+  -readability-identifier-length,
+  -readability-implicit-bool-conversion,
+  -readability-braces-around-statements,
+  -readability-else-after-return,
+  -misc-definitions-in-headers,
+  -bugprone-infinite-loop,
+  -cert-dcl37-c,
+  -bugprone-reserved-identifier,
+  -cert-dcl51-cpp,
+FormatStyle: none
+CheckOptions:
+  - { key: readability-function-cognitive-complexity.Threshold, value: 37 }
