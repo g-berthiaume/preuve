@@ -88,7 +88,7 @@ Preprocessor options:
 ## API Reference
 
 
-```c
+```txt
 // Tests
 TEST(TEST_SUITE_NAME, TEST_CASE_NAME)
 SKIP_TEST(TEST_SUITE_NAME, TEST_CASE_NAME)
@@ -113,13 +113,13 @@ VERIFY_NOT_EQUAL_ARRAY(LEFT_LEN, LEFT, RIGHT_LEN, RIGHT)
 ## Contributing
 
 Please don't send me GenAI slop.  
-Otherwise suggestion, request and bug report are welcome.
+Otherwise, suggestions, requests, and bug reports are welcome.
 
 
 ## Check if you're up-to-date
 
 ```sh
-curl -s https://raw.githubusercontent.com/g-berthiaume/preuve/refs/heads/main/preuve.h | grep "#define PREUVE_VERSION"
+curl -s https://raw.githubusercontent.com/g-berthiaume/preuve.h/refs/heads/main/preuve.h | grep "#define PREUVE_VERSION"
 ```
 
 
