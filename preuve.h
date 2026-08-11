@@ -1754,6 +1754,10 @@ Preuve_Summary_t preuve_run_all_tests(Preuve_OutStream_t *stream, Preuve_TestCas
 
         if (!test_case->should_skip)
         {
+            // We flush before executing the function because in case the function is slow,
+            // we want the user to understand that there's a test going on.
+            stream->flush(stream);
+
             test_case->test_function();
         }
 
