@@ -465,8 +465,8 @@ struct Preuve_TestCase
 
     struct
     {
-        int32_t verify_count;
-        int32_t failed_verify_count;
+        int64_t verify_count;
+        int64_t failed_verify_count;
     } result;
 };
 
@@ -502,7 +502,7 @@ void preuve_print_test_case_result_header(Preuve_OutStream_t     *stream,
                                           Preuve_TestCaseResult_t result,
                                           Preuve_Str_t            test_suite_name,
                                           Preuve_Str_t            test_case_name,
-                                          int32_t                 verify_statement_count);
+                                          int64_t                 verify_statement_count);
 
 typedef struct
 {
@@ -1335,7 +1335,7 @@ void preuve_print_test_case_result_header(Preuve_OutStream_t     *stream,
                                           Preuve_TestCaseResult_t result,
                                           Preuve_Str_t            test_suite_name,
                                           Preuve_Str_t            test_case_name,
-                                          int32_t                 verify_statement_count)
+                                          int64_t                 verify_statement_count)
 {
 
     Preuve_Str_t tab = PREUVE__STRL(" ");
